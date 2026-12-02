@@ -187,9 +187,6 @@ GET /api/install/:id/manifest.plist   （HTTPS）
 
 
 ## 🥰 Acknowledgments
-
-For projects that was stolen and used heavily:
-
 - [ipatool](https://github.com/majd/ipatool)
 - [Asspp](https://github.com/Lakr233/Asspp)
 - [AssppWeb](https://github.com/Lakr233/AssppWeb)
