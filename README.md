@@ -183,3 +183,13 @@ GET /api/install/:id/manifest.plist   （HTTPS）
 2. **下载进度精细化**：解析 ipatool verbose 日志中的分块信息，替换按文件大小的估算。
 3. **会话加密存储**：用本机密钥加密 `cookies` / `anisette`，避免明文落盘。
 4. **多账号并发下载**：当前任务队列按进程内 Map 管理，可增加并发上限与队列。
+
+
+
+## 🥰 Acknowledgments
+
+For projects that was stolen and used heavily:
+
+- [ipatool](https://github.com/majd/ipatool)
+- [Asspp](https://github.com/Lakr233/Asspp)
+- [AssppWeb](https://github.com/Lakr233/AssppWeb)
